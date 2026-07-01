@@ -1,0 +1,7 @@
+IDA Hotkeys — personal
+
+Shift+F5: Structures
+Ctrl+Shift+F: Function list
+Alt+F7: Run script
+Shift+F12: Strings window
+Ctrl+E: Export data
